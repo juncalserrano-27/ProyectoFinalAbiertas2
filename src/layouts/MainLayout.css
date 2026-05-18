@@ -1,7 +1,11 @@
 .main-layout {
-	width: 100%;
-	min-height: 100vh;
-	overflow-x: hidden;
-	background: transparent;
-	color: var(--color-tertiary);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--bg);
+  overflow-x: hidden;
+}
+
+.main-content {
+  flex: 1;
 }

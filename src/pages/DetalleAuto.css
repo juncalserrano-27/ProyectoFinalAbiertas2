@@ -1,0 +1,211 @@
+.detalle-page {
+  min-height: 100vh;
+  padding: 2rem 0 4rem;
+}
+
+.detalle-page__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.detalle-page__back {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  margin-bottom: 2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: color 0.2s;
+  font-family: 'Inter', sans-serif;
+}
+
+.detalle-page__back:hover {
+  color: var(--text);
+}
+
+.detalle-page__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+/* ── IMAGEN ───────────────────────────── */
+.detalle-page__image-section {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  position: sticky;
+  top: 84px;
+  box-shadow: var(--shadow);
+  background: var(--surface);
+}
+
+.detalle-page__image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── INFO ─────────────────────────────── */
+.detalle-page__brand {
+  display: block;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.detalle-page__title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 2rem;
+  line-height: 1.1;
+}
+
+.detalle-page__specs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.detalle-page__spec {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.detalle-page__spec-label {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.detalle-page__spec-value {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.detalle-page__price-section {
+  background: var(--accent-glow);
+  border: 1px solid rgba(0, 245, 212, 0.3);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.detalle-page__price-label {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.detalle-page__price {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.detalle-page__description {
+  margin-bottom: 2rem;
+}
+
+.detalle-page__description h3 {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.75rem;
+}
+
+.detalle-page__description p {
+  color: var(--text-muted);
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+.detalle-page__actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ── NOT FOUND ────────────────────────── */
+.detalle-not-found {
+  max-width: 480px;
+  margin: 6rem auto;
+  text-align: center;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.detalle-not-found__icon {
+  font-size: 3.5rem;
+}
+
+.detalle-not-found h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.7rem;
+}
+
+.detalle-not-found p {
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+/* ── RESPONSIVE ───────────────────────── */
+@media (max-width: 900px) {
+  .detalle-page__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detalle-page__image-section {
+    position: static;
+  }
+
+  .detalle-page__title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .detalle-page__inner {
+    padding: 0 1rem;
+  }
+
+  .detalle-page__specs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .detalle-page__title {
+    font-size: 1.7rem;
+  }
+}
